@@ -1,2 +1,1 @@
-Welcome to the SYS-255-Tech-Journal wiki!
-gfhhgfjjcbvhgsg
+SYS255-Lab 1 

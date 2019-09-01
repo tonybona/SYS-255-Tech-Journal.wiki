@@ -1,1 +1,1 @@
-stuff
+course journals

@@ -1,1 +1,1 @@
-# course journals
+# Course Journals

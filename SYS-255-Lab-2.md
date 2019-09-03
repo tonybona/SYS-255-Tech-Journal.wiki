@@ -1,1 +1,1 @@
-I opened my vSphere and configured the ip settings and computer name of of ad01 with server manager
+In this lab I configured vSphere machine ad01's ip settings and computer name with server manager

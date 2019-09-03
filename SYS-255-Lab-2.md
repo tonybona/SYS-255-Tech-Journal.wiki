@@ -1,1 +1,1 @@
-In this lab I configured vSphere machine ad01's ip settings and computer name with server manager
+In this lab I configured vSphere machine ad01's ip settings and computer name with server manager, then i used powershell to confirm connectivity.

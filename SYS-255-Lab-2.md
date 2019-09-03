@@ -1,1 +1,1 @@
-In this lab I configured vSphere machine ad01's ip settings and computer name with server manager, then i used powershell to confirm connectivity.
+In this lab I configured vSphere machine ad01's ip settings and computer name with server manager. My name(anthonybon now) was to long for NetBIOS a common vulnerability exploited by hackers that is baked into the kernel, then i used PowerShell to confirm connectivity. Going back to server manager I went to he manage tab then add roles and features to install Active Directory Domain Services ADDS.

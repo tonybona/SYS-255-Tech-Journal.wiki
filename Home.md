@@ -1,1 +1,1 @@
-Welcome to the SYS-255-Tech-Journal wiki!
+Welcome to my SYS-255-Tech-Journal wiki!

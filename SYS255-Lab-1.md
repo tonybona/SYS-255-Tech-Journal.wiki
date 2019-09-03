@@ -1,6 +1,6 @@
 In this lab I created a small network using vSphere a cloud computing platform. I used this network to establish
 a firewall from Opensense a open source firewall it was connected to a WAN(10.0.17.118/24) and a LAN(10.0.5.2/24)
-,I configured Opensense in command prompt and assigned the Ip interfaces. Then I used Opensese GUI to allow the network to go through the firewall and connect to the internet. I confirmed that fw01 and sks01 could both ping without error. I opened PowerShell and used it order to check functionality of the networks and that the host and account name were correct. I ran Tracert  in command prompt with a max of 3 hops to show packets routing from the LAN to the WAN.
+,I configured Opensense in command prompt assigning the Ip interfaces. Then I used Opensese GUI to allow the network to go through the firewall and connect to the internet. I confirmed that fw01 and sks01 could both ping without error. I opened PowerShell and used it order to check functionality of the networks and that the host and account name were correct. I ran Tracert  in command prompt with a max of 3 hops to show packets routing from the LAN to the WAN.
 
 **Research** 
 

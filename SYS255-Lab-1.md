@@ -6,8 +6,8 @@ Items to research
 
 vSphere
 A cloud computing platform from VMware that encompasses four products. ESXi a Type-1 hypervisor that runs on the host computers for the virtual machines executing and allocating resources. ESxi comes in two forms Installable which can be put onto a hard drive like any other operating system and Embedded which runs as firmware on the host computer.
-vCenter server is the products that runs and stops the virtual machines alongwith other mangement tasks.
-vcenter Cient allows you to access vCenter remotley and is what the user mostly interacts with. The Virtual Machine File System is what vSphere uses to allocate disk space for virtual machines.
+vCenter server is the products that runs and stops the virtual machines along with other management tasks.
+vcenter Client allows you to access vCenter remotely and is what the user mostly interacts with. The Virtual Machine File System is what vSphere uses to allocate disk space for virtual machines.
 
 Powershell
 A task automation and configuration management framework from Microsoft, consisting of a command-line shell and associated scripting. Power Shell is opensource, its available on GitHub, it is object oriented and has a transcipt

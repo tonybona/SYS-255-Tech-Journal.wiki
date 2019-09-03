@@ -1,0 +1,1 @@
+I opened my vSphere and configured the ip settings and computer name of of ad01 with server manager

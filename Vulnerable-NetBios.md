@@ -1,0 +1,3 @@
+Net Bios is a Microsoft protocol used on windows to share resources something that woukd used for transporting a file on a shared server. Bad actors could use port 139 to perform what is called foot printing which is the gathering of PC name, IP Address of the system and associated systems. General advice is to avoid Net Bios when possible and when not to harden it against attack with things like strong passwords, disabling of guest accounts, limit acces to the root, and protect your directories. Net Bios is another glaring what in Microsoft's toolbox.
+
+Tom Ozlak, https://www.techrepublic.com/blog/it-security/the-problem-with-netbios/

@@ -4,5 +4,5 @@
 
 [How anti virus works](https://github.com/tonybona/SYS-255-Tech-Journal/wiki/How-Anti-virus-works)
 
-[How anti virus works](https://github.com/tonybona/SYS-255-Tech-Journal/wiki/How-Anti-virus-works)
+[Old vulnerable Net bios](https://github.com/tonybona/SYS-255-Tech-Journal/wiki/Vulnerable-NetBios)
 

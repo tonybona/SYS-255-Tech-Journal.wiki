@@ -1,1 +1,2 @@
-cant ping google check cabling 
+couldn't ping google had to the check cabling 
+I forgot I had used a capital a in my name for dhcp01 which caused login issues. SSH was not enabled so I had to figure out where it was hidden which was in Apps and optional features.

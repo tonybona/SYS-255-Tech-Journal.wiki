@@ -1,2 +1,2 @@
 couldn't ping google had to the check cabling 
-I forgot I had used a capital a in my name for dhcp01 which caused login issues. SSH was not enabled so I had to figure out where it was hidden which was in Apps and optional features.
+I forgot I had used a capital a in my name for dhcp01 which caused login issues best to always check syntax. SSH was not enabled so I had to figure out where it was hidden which was supposed to be in Manage optional features under Apps and features  but I did not have the option to add OpenSSH Client so I downloaded Putty for my SSH. I then reviewed the lab again and realized I was on the wrong VM check the host name of the example before proceeding with the lab.

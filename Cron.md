@@ -1,0 +1,3 @@
+Cron is a shell like utility that uses Cron Jobs to run automated tasks. Crontab -l shows current user, -e will allow you to edit current jobs and if it is your first time it will make you pick a text editor. Once inside the editor you can begin to configure jobs the default length with five asterisks as one minute followed by the timed command. Crontab can also be configured to execute after a reboot. Users can erase there Crontabs with -r. Many websites have created means to more easily interpret and write Cronjobs.   
+
+https://www.ostechnix.com/a-beginners-guide-to-cron-jobs/

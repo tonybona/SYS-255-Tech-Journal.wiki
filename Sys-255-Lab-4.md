@@ -1,1 +1,1 @@
-Using Putty I accessed dhcp01-Anthony from ad01-antohny.
+Using Putty I accessed dhcp01-Anthony from ad01-antohny. I then used nano to access and edit dhcpd.conf to change domain name, DNS, range and subnet mask, I forgot the closing bracket and had to go back and fix that.

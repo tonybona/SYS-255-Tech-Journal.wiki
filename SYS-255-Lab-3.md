@@ -3,4 +3,6 @@ I forgot I had used a capital a in my name for dhcp01 which caused login issues 
 
 Wallen, Jack. “How to Effectively Clear Your Bash History.” TechRepublic, TechRepublic, 4 June 2016, https://www.techrepublic.com/article/how-to-effectively-clear-your-bash-history/.
 
+"where is" killed the tab cause of chrome shortcuts
+
 Daemon- a background process that handles requests for services such as print spooling and file transfers, and is dormant when not required.

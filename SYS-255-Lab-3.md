@@ -4,4 +4,4 @@ https://sites.google.com/a/champlain.edu/cncs-wiki/home/operating-systems/linux/
 
 Wallen, Jack. “How to Effectively Clear Your Bash History.” TechRepublic, TechRepublic, 4 June 2016, https://www.techrepublic.com/article/how-to-effectively-clear-your-bash-history/.
 
-"where is" killed the tab cause of chrome shortcuts
+"where is" killed the tab caused by Chrome's shortcuts

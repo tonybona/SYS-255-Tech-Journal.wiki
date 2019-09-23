@@ -1,0 +1,1 @@
+I used vim to change the ssh config so root access would not be available over SSH. To get to the file I typed "sudo vim /etc/ssh/sshd_config" once inside the file I entered insert mode and removed the # which commented line 38 and changed permitted root access from yes to no.

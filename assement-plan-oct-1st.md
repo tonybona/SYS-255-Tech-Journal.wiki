@@ -1,0 +1,1 @@
+I will condense the labs into one document to make my progress more efficient. I will make sure to note that active directory will take time and that I should work elsewhere while it gets setup.

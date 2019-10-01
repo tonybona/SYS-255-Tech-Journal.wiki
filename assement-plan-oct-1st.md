@@ -1,1 +1,3 @@
 I will condense the labs into one document to make my progress more efficient. I will make sure to note that active directory will take time and that I should work elsewhere while it gets setup. DHCP and ADDS can be setup at the same time. Make sure to restart when I change settings in Linux. Subnet mask will always be 255.255.255.0 /24 cidr notation. RFC 1918 is helpful for Opensense. I have to configure a firewall, domain controller, DHCP server, and join a workstation to a domain and network with DHCP.
+
+https://docs.google.com/document/d/1vMn9Td1mz18QjNz6gxR_jKFz-0U_daI1xkxs4XdFceM/edit

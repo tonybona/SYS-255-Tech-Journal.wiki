@@ -1,2 +1,9 @@
 dhcp01 down
-create static IPs :
+create static IPs : web - 10.0.5.4 ad - 10.0.5.6 wks - 10.0.5.3 fs -1 10.0.5.8 dns - 10.0.5.6
+
+To replace the dhcp server I will install a dhcp server and dhcp server tools through ad onto fs using server manager.
+
+
+
+
+

@@ -1,0 +1,1 @@
+Using "realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local realm list" I joined my Linux web01 server to the the anthony.local domain. I only had difficulties with syntax the command on its own worked with the system.

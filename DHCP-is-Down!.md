@@ -1,0 +1,1 @@
+Using server manager I added dhcp services to fs01. From server manager I configured the dhcp server creating a scope for my domain. The scope was called DHCPfs it went from 10.0.5.3 to 10.0.5.20 and had the default lease time of 8 days.
